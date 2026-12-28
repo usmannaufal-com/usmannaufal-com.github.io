@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Editing and Videografi</title>
+<meta name="claude:search" content="Website portofolio video editing dan videografi Muhammad Usman Naufal. Berisi showreel tiga video, pengalaman, tools, dan kontak, dengan tampilan gelap hitam ungu.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Unbounded:wght@500;800&display=swap">
+<style>
+/* layout: hero split, timeline strip, showreel (1 wide + 2 tall), info, kontak */
+:root{--bg:#09070d;--panel:#14101d;--line:#2c2440;--fg:#f3f0fa;--mute:#aaa2bd;--ungu:#9b5cff;--lila:#c7a6ff;color-scheme:dark}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;margin:0;line-height:1.15;text-wrap:balance}
+p{margin:0}a{color:var(--lila)}
+a:focus-visible,video:focus-visible,button:focus-visible{outline:2px solid var(--lila);outline-offset:3px}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:18px}
+nav b{font-family:Unbounded,sans-serif;font-weight:800}
+nav div{display:flex;gap:20px}nav a{color:var(--mute);text-decoration:none}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:32px;align-items:end;padding-top:40px}
+.hero h1{font-size:clamp(28px,5.4vw,58px);font-weight:800;margin-bottom:20px}
+.hero h1 span{color:var(--ungu)}
+.hero .txt{padding-bottom:40px;min-width:0}
+.btn{display:inline-block;margin-top:24px;background:var(--ungu);color:#09070d;font-weight:600;padding:12px 24px;border-radius:999px;text-decoration:none}
+.foto{background:radial-gradient(circle at 50% 45%,#7b35e8 0,#35155f 38%,transparent 70%)}
+.foto img{display:block;width:100%;height:auto;max-width:420px;margin:0 auto}
+.strip{border-block:1px solid var(--line);background:var(--panel);height:36px;background-image:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 12px);background-size:100% 10px;background-repeat:no-repeat;position:relative}
+.strip::after{content:"";position:absolute;top:0;bottom:0;left:38%;width:2px;background:var(--ungu)}
+section{padding-block:64px 0}
+h2{font-size:clamp(22px,3.4vw,32px);margin-bottom:28px}
+.work{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;min-width:0}
+.work video{display:block;width:100%;background:#000}
+.wide video{aspect-ratio:4/3}
+.tall video{aspect-ratio:9/16}
+.meta{padding:18px 20px 22px}
+.meta h3{font-size:18px;margin-bottom:8px}
+.meta small{display:block;color:var(--lila);font-size:13px;font-variant-numeric:tabular-nums;margin-bottom:6px}
+.meta p{color:var(--mute)}
+.wide{max-width:760px;margin:0 auto 24px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:760px;margin:0 auto}
+.info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.row{border-top:1px solid var(--line);padding-block:16px}
+.row strong{display:block}.row span{color:var(--mute);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chips span{border:1px solid var(--ungu);border-radius:999px;padding:6px 16px}
+footer{margin-top:72px;background:linear-gradient(180deg,var(--bg),#22103f);padding-block:56px 40px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap:anywhere;user-select:text}
+@media(max-width:700px){.hero,.info{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:0}.duo{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<nav class="w"><b>USMAN.</b><div><a href="#karya">Karya</a><a href="#profil">Profil</a><a href="#kontak">Kontak</a></div></nav>
+<header class="w hero">
+  <div class="txt">
+    <h1>Video Editing <span>and Videografi</span></h1>
+    <p><strong>Muhammad Usman Naufal</strong>, video editor di Jakarta Pusat. Saya menyusun cerita dari papan cerita sampai potongan akhir, dengan ritme, warna, dan teks yang mendukung isi video.</p>
+    <a class="btn" href="#karya">Tonton karya</a>
+  </div>
+  <div class="foto"><img src="foto.webp" width="720" height="900" alt="Muhammad Usman Naufal berjas hitam dan berdasi"></div>
+</header>
+<div class="strip" aria-hidden="true"></div>
+
+<main class="w">
+<section id="karya">
+  <h2>Showreel</h2>
+  <article class="work wide">
+    <video controls playsinline preload="none" poster="gunung.jpg" src="gunung.mp4" aria-label="Video pendakian gunung"></video>
+    <div class="meta"><small>00:33 · Landscape 4:3</small><h3>Cerita Pendakian</h3><p>Vlog gunung dengan teks dinamis, transisi, efek multi-frame, dan pewarnaan sinematik.</p><p>Peran: belum diisi</p></div>
+  </article>
+  <div class="duo">
+    <article class="work tall">
+      <video controls playsinline preload="none" poster="kereta.jpg" src="kereta.mp4" aria-label="Video sinematik perjalanan kereta"></video>
+      <div class="meta"><small>01:03 · Vertikal 9:16</small><h3>Perjalanan seperti Film</h3><p>Sinematik perjalanan kereta, dari persiapan kamera sampai tampilan layar lebar.</p><p>Peran: belum diisi</p></div>
+    </article>
+    <article class="work tall">
+      <video controls playsinline preload="none" poster="tutorial.jpg" src="tutorial.mp4" aria-label="Video tutorial editing"></video>
+      <div class="meta"><small>01:04 · Vertikal 9:16</small><h3>Tutorial Editing</h3><p>Konten edukasi dengan teks animasi, sisipan visual, dan cuplikan proses editing di ponsel.</p><p>Peran: belum diisi</p></div>
+    </article>
+  </div>
+</section>
+
+<section id="profil" class="info">
+  <div>
+    <h2>Pengalaman</h2>
+    <div class="row"><strong>Video Editor</strong><span>Lembaga Pendidikan · 2022–2023</span><p>Membuat papan cerita, lalu memotong dan merangkai klip sesuai skrip.</p></div>
+    <div class="row"><strong>Admin Support/Supply</strong><span>SPX Express · 2024–sekarang</span></div>
+    <div class="row"><strong>Staff Administrasi</strong><span>Lembaga Pendidikan · 2023–2024</span></div>
+  </div>
+  <div>
+    <h2>Tools</h2>
+    <div class="chips"><span>CapCut</span><span>Canva</span></div>
+    <h2>Pendidikan</h2>
+    <div class="row"><strong>MA Majma'ul Bahrain, Bogor</strong><span>2021–2024</span></div>
+  </div>
+</section>
+</main>
+
+<footer id="kontak"><div class="w">
+  <h2>Mari bekerja sama</h2>
+  <ul>
+    <li>WhatsApp: +62 856-9278-2956</li>
+    <li>Email: usmannaufal596@gmail.com</li>
+    <li>Instagram: <a href="https://www.instagram.com/usmannaufal_" target="_blank" rel="noopener">@usmannaufal_</a></li>
+  </ul>
+</div></footer>
+<script>
+document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>o!==v&&o.pause())));
+</script>
+</html>
