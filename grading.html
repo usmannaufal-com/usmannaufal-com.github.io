@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Color Grading</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Unbounded:wght@500;800&display=swap">
+<style>
+/* layout: hero split, timeline strip, showreel (1 wide + 2 tall), info, kontak */
+:root{--bg:#09070d;--panel:#14101d;--line:#2c2440;--fg:#f3f0fa;--mute:#aaa2bd;--ungu:#9b5cff;--lila:#c7a6ff;color-scheme:dark}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;margin:0;line-height:1.15;text-wrap:balance}
+p{margin:0}a{color:var(--lila)}
+a:focus-visible,video:focus-visible,button:focus-visible{outline:2px solid var(--lila);outline-offset:3px}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:18px}
+nav b{font-family:Unbounded,sans-serif;font-weight:800}
+nav div{display:flex;gap:20px}nav a{color:var(--mute);text-decoration:none}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:32px;align-items:end;padding-top:40px}
+.hero h1{font-size:clamp(28px,5.4vw,58px);font-weight:800;margin-bottom:20px}
+.hero h1 span{color:var(--ungu)}
+.hero .txt{padding-bottom:40px;min-width:0}
+.btn{display:inline-block;margin-top:24px;background:var(--ungu);color:#09070d;font-weight:600;padding:12px 24px;border-radius:999px;text-decoration:none}
+.foto{background:radial-gradient(circle at 50% 45%,#7b35e8 0,#35155f 38%,transparent 70%)}
+.foto img{display:block;width:100%;height:auto;max-width:420px;margin:0 auto}
+.strip{border-block:1px solid var(--line);background:var(--panel);height:36px;background-image:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 12px);background-size:100% 10px;background-repeat:no-repeat;position:relative}
+.strip::after{content:"";position:absolute;top:0;bottom:0;left:38%;width:2px;background:var(--ungu)}
+section{padding-block:64px 0}
+h2{font-size:clamp(22px,3.4vw,32px);margin-bottom:28px}
+.work{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;min-width:0}
+.work video{display:block;width:100%;background:#000}
+.wide video{aspect-ratio:4/3}
+.tall video{aspect-ratio:9/16}
+.meta{padding:18px 20px 22px}
+.meta h3{font-size:18px;margin-bottom:8px}
+.meta small{display:block;color:var(--lila);font-size:13px;font-variant-numeric:tabular-nums;margin-bottom:6px}
+.meta p{color:var(--mute)}
+.wide{max-width:760px;margin:0 auto 24px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:760px;margin:0 auto}
+.info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.row{border-top:1px solid var(--line);padding-block:16px}
+.row strong{display:block}.row span{color:var(--mute);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chips span{border:1px solid var(--ungu);border-radius:999px;padding:6px 16px}
+footer{margin-top:72px;background:linear-gradient(180deg,var(--bg),#22103f);padding-block:56px 40px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap:anywhere;user-select:text}
+@media(max-width:700px){.hero,.info{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:0}.duo{grid-template-columns:minmax(0,1fr)}}
+.insight{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:8px;align-items:start}
+.insight img{display:block;width:100%;height:auto;border-radius:8px}
+.stat{list-style:none;padding:0;margin:12px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;color:var(--mute);font-size:14px}
+.stat b{color:var(--lila)}
+.duo{align-items:start}
+.aksi{display:flex;flex-wrap:wrap;gap:12px}
+.btn.alt{background:transparent;color:var(--lila);border:1px solid var(--ungu)}
+.grade{margin-bottom:24px}
+.grade video{aspect-ratio:16/9}
+</style>
+<nav class="w"><b>UsmanProject_</b><div><a href="index.html">← Kembali</a></div></nav>
+<main class="w">
+<section>
+  <h1 style="font-size:clamp(28px,5.4vw,48px);margin-bottom:28px">Color <span style="color:var(--ungu)">Grading</span></h1>
+  <article class="work grade">
+    <video controls playsinline preload="none" poster="color1.jpg" src="color1.mp4" aria-label="Malam di Plaza Malioboro"></video>
+    <div class="meta"><small>00:09 · Landscape 16:9</small><h3>Malam di Plaza Malioboro</h3><p>Cahaya lampu kota, papan neon hijau, dan andong di depan plaza.</p></div>
+  </article>
+  <article class="work grade">
+    <video controls playsinline preload="none" poster="color2.jpg" src="color2.mp4" aria-label="Merah Putih di Malioboro"></video>
+    <div class="meta"><small>00:06 · Landscape 16:9</small><h3>Merah Putih di Malioboro</h3><p>Deretan bendera dengan latar bangunan dan langit malam.</p></div>
+  </article>
+  <article class="work grade">
+    <video controls playsinline preload="none" poster="color3.jpg" src="color3.mp4" aria-label="Lalu Lintas Malam"></video>
+    <div class="meta"><small>00:11 · Landscape 16:9</small><h3>Lalu Lintas Malam</h3><p>Suasana jalan dengan pedagang, kendaraan, dan pejalan kaki.</p></div>
+  </article>
+</section>
+<p style="padding-block:24px 56px"><a class="btn" href="index.html">Kembali ke portofolio</a></p>
+</main>
+<script>
+document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>o!==v&&o.pause())));
+</script>
+</html>
