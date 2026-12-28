@@ -47,6 +47,11 @@ h2{font-size:clamp(22px,3.4vw,32px);margin-bottom:28px}
 footer{margin-top:72px;background:linear-gradient(180deg,var(--bg),#22103f);padding-block:56px 40px}
 footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap:anywhere;user-select:text}
 @media(max-width:700px){.hero,.info{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:0}.duo{grid-template-columns:minmax(0,1fr)}}
+.insight{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:8px;align-items:start}
+.insight img{display:block;width:100%;height:auto;border-radius:8px}
+.stat{list-style:none;padding:0;margin:12px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;color:var(--mute);font-size:14px}
+.stat b{color:var(--lila)}
+.duo{align-items:start}
 </style>
 
 <nav class="w"><b>USMAN.</b><div><a href="#karya">Karya</a><a href="#profil">Profil</a><a href="#kontak">Kontak</a></div></nav>
@@ -70,7 +75,13 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap
   <div class="duo">
     <article class="work tall">
       <video controls playsinline preload="none" poster="kereta.jpg" src="kereta.mp4" aria-label="Video sinematik perjalanan kereta"></video>
-      <div class="meta"><small>01:03 · Vertikal 9:16</small><h3>Perjalanan seperti Film</h3><p>Sinematik perjalanan kereta, dari persiapan kamera sampai tampilan layar lebar.</p><p>Peran: belum diisi</p></div>
+      <div class="insight">
+        <a href="insight1.jpg" target="_blank" rel="noopener"><img src="insight1.jpg" width="720" height="1271" alt="Insight Reel: ringkasan tayangan dan interaksi"></a>
+        <a href="insight2.jpg" target="_blank" rel="noopener"><img src="insight2.jpg" width="720" height="1120" alt="Insight Reel: data pemirsa"></a>
+      </div>
+      <div class="meta"><small>01:03 · Vertikal 9:16 · Reel viral</small><h3>Perjalanan seperti Film</h3><p>Reel sinematik perjalanan kereta ini masuk FYP dan viral, dengan 287.200 tayangan dan 253.899 pemirsa. 99,7% penontonnya bukan pengikut.</p>
+      <ul class="stat"><li><b>24,8 rb</b> suka</li><li><b>3,2 rb</b> disimpan</li><li><b>1,8 rb</b> dibagikan</li><li><b>562</b> posting ulang</li><li><b>124</b> komentar</li><li><b>188</b> pengikut baru</li></ul>
+      <p>Rata-rata ditonton 16 detik. Mayoritas pemirsa berusia 18–34 tahun (84,5%).</p><p>Peran: belum diisi</p></div>
     </article>
     <article class="work tall">
       <video controls playsinline preload="none" poster="tutorial.jpg" src="tutorial.mp4" aria-label="Video tutorial editing"></video>
