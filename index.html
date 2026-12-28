@@ -5,7 +5,7 @@
 <title>Video Editing and Videografi</title>
 <meta name="claude:search" content="Website portofolio video editing dan videografi Muhammad Usman Naufal. Berisi showreel tiga video, tools, dan kontak, dengan tampilan gelap hitam ungu.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&family=Unbounded:wght@500;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Unbounded:wght@500;800&display=swap">
 <style>
 /* layout: hero split, timeline strip, showreel (1 wide + 2 tall), info, kontak */
 :root{--bg:#09070d;--panel:#14101d;--line:#2c2440;--fg:#f3f0fa;--mute:#aaa2bd;--ungu:#9b5cff;--lila:#c7a6ff;color-scheme:dark}
@@ -52,35 +52,16 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap
 .stat{list-style:none;padding:0;margin:12px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;color:var(--mute);font-size:14px}
 .stat b{color:var(--lila)}
 .duo{align-items:start}
-.aksi{display:flex;flex-wrap:wrap;gap:12px}
-.btn.alt{background:transparent;color:var(--lila);border:1px solid var(--ungu)}
-.grade{margin-bottom:24px}
-.grade video{aspect-ratio:16/9}
-.foto img{-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 99%);mask-image:linear-gradient(to bottom,#000 62%,transparent 99%)}
-#grading{padding-top:56px}
-.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:760px;margin:0 auto}
-.reel{position:relative;aspect-ratio:9/16;border:0;padding:0;border-radius:12px;overflow:hidden;background:var(--panel);cursor:pointer}
-.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.reel::after{content:"\25B6";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:14px;line-height:40px;padding-left:2px;box-sizing:border-box;text-align:center}
-.player{position:fixed;inset:0;z-index:20;background:rgba(5,3,10,.95);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px}
-.player[hidden]{display:none}
-.player video{max-width:100%;max-height:80%}
-.player button{background:var(--ungu);border:0;border-radius:999px;padding:10px 24px;font:600 15px Inter,sans-serif;color:#09070d;cursor:pointer}
-/* tulisan PORTOFOLIO di belakang foto */
-.foto{position:relative;isolation:isolate;min-width:0;padding-top:72px}
-.foto img{position:relative}
-.judul{position:absolute;top:0;left:0;width:100%;height:auto;z-index:-1;font-family:Anton,Impact,'Arial Narrow',sans-serif;font-size:300px;pointer-events:none}
 </style>
 
-<nav class="w"><b>naufalproject.</b><div><a href="#karya">Karya</a><a href="#profil">Profil</a><a href="#kontak">Kontak</a></div></nav>
+<nav class="w"><b>USMAN.</b><div><a href="#karya">Karya</a><a href="#profil">Profil</a><a href="#kontak">Kontak</a></div></nav>
 <header class="w hero">
   <div class="txt">
     <h1>Video Editing <span>and Videografi</span></h1>
     <p><strong>Muhammad Usman Naufal</strong>, video editor di Jakarta Pusat. Saya menyusun cerita dari papan cerita sampai potongan akhir, dengan ritme, warna, dan teks yang mendukung isi video.</p>
-    <div class="aksi"><a class="btn" href="#karya">Tonton karya</a><a class="btn alt" href="#grading">Color grading</a></div>
+    <a class="btn" href="#karya">Tonton karya</a>
   </div>
-  <div class="foto">
-    <svg class="judul" viewBox="0 0 600 340" role="img" aria-label="Portofolio"><defs><linearGradient id="pudar" gradientUnits="userSpaceOnUse" x1="0" y1="40" x2="0" y2="340"><stop offset="0" stop-color="#f3f0fa"/><stop offset=".55" stop-color="#c7a6ff" stop-opacity=".8"/><stop offset="1" stop-color="#9b5cff" stop-opacity="0"/></linearGradient></defs><text x="0" y="300" textLength="600" lengthAdjust="spacingAndGlyphs" fill="url(#pudar)">PORTOFOLIO</text></svg><img src="foto.webp" width="720" height="900" alt="Muhammad Usman Naufal berjas hitam dan berdasi"></div>
+  <div class="foto"><img src="foto.webp" width="720" height="900" alt="Muhammad Usman Naufal berjas hitam dan berdasi"></div>
 </header>
 <div class="strip" aria-hidden="true"></div>
 
@@ -89,7 +70,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap
   <h2>Showreel</h2>
   <article class="work wide">
     <video controls playsinline preload="none" poster="gunung.jpg" src="gunung.mp4" aria-label="Video pendakian gunung"></video>
-    <div class="meta"><small>00:33 · Landscape 4:3</small><h3>Cerita Pendakian</h3><p>Vlog gunung dengan teks dinamis, transisi, efek multi-frame, dan pewarnaan sinematik.</p></div>
+    <div class="meta"><small>00:33 · Landscape 4:3</small><h3>Cerita Pendakian</h3><p>Vlog gunung dengan teks dinamis, transisi, efek multi-frame, dan pewarnaan sinematik.</p><p>Peran: belum diisi</p></div>
   </article>
   <div class="duo">
     <article class="work tall">
@@ -100,23 +81,12 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap
       </div>
       <div class="meta"><small>01:03 · Vertikal 9:16 · Reel viral</small><h3>Perjalanan seperti Film</h3><p>Reel sinematik perjalanan kereta ini masuk FYP dan viral, dengan 287.200 tayangan dan 253.899 pemirsa. 99,7% penontonnya bukan pengikut.</p>
       <ul class="stat"><li><b>24,8 rb</b> suka</li><li><b>3,2 rb</b> disimpan</li><li><b>1,8 rb</b> dibagikan</li><li><b>562</b> posting ulang</li><li><b>124</b> komentar</li><li><b>188</b> pengikut baru</li></ul>
-      <p>Rata-rata ditonton 16 detik. Mayoritas pemirsa berusia 18–34 tahun (84,5%).</p></div>
+      <p>Rata-rata ditonton 16 detik. Mayoritas pemirsa berusia 18–34 tahun (84,5%).</p><p>Peran: belum diisi</p></div>
     </article>
     <article class="work tall">
       <video controls playsinline preload="none" poster="tutorial.jpg" src="tutorial.mp4" aria-label="Video tutorial editing"></video>
-      <div class="meta"><small>01:04 · Vertikal 9:16</small><h3>Tutorial Editing</h3><p>Konten edukasi dengan teks animasi, sisipan visual, dan cuplikan proses editing di ponsel.</p></div>
+      <div class="meta"><small>01:04 · Vertikal 9:16</small><h3>Tutorial Editing</h3><p>Konten edukasi dengan teks animasi, sisipan visual, dan cuplikan proses editing di ponsel.</p><p>Peran: belum diisi</p></div>
     </article>
-  </div>
-  <div id="grading">
-    <h2>Color Grading</h2>
-    <div class="reels">
-      <button class="reel" data-src="reel1.mp4" aria-label="Putar video color grading 1"><img src="reel1.jpg" alt=""></button>
-      <button class="reel" data-src="reel2.mp4" aria-label="Putar video color grading 2"><img src="reel2.jpg" alt=""></button>
-      <button class="reel" data-src="reel3.mp4" aria-label="Putar video color grading 3"><img src="reel3.jpg" alt=""></button>
-      <button class="reel" data-src="reel4.mp4" aria-label="Putar video color grading 4"><img src="reel4.jpg" alt=""></button>
-      <button class="reel" data-src="reel5.mp4" aria-label="Putar video color grading 5"><img src="reel5.jpg" alt=""></button>
-      <button class="reel" data-src="reel6.mp4" aria-label="Putar video color grading 6"><img src="reel6.jpg" alt=""></button>
-    </div>
   </div>
 </section>
 
@@ -134,14 +104,6 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap
     <li>Instagram: <a href="https://www.instagram.com/usmannaufal_" target="_blank" rel="noopener">@usmannaufal_</a></li>
   </ul>
 </div></footer>
-<div class="player" hidden><video controls playsinline></video><button type="button">Tutup</button></div>
-<script>
-const player=document.querySelector('.player'),pv=player.querySelector('video');
-document.querySelectorAll('.reel').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('video').forEach(v=>v.pause());pv.src=b.dataset.src;player.hidden=false;pv.play().catch(()=>{});}));
-function tutup(){pv.pause();pv.removeAttribute('src');pv.load();player.hidden=true;}
-player.querySelector('button').addEventListener('click',tutup);
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!player.hidden)tutup();});
-</script>
 <script>
 document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>o!==v&&o.pause())));
 </script>
