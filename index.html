@@ -5,7 +5,7 @@
 <title>Video Editing and Videografi</title>
 <meta name="claude:search" content="Website portofolio video editing dan videografi Muhammad Usman Naufal. Berisi showreel tiga video, tools, dan kontak, dengan tampilan gelap hitam ungu.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Unbounded:wght@500;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&family=Unbounded:wght@500;800&display=swap">
 <style>
 /* layout: hero split, timeline strip, showreel (1 wide + 2 tall), info, kontak */
 :root{--bg:#09070d;--panel:#14101d;--line:#2c2440;--fg:#f3f0fa;--mute:#aaa2bd;--ungu:#9b5cff;--lila:#c7a6ff;color-scheme:dark}
@@ -66,6 +66,10 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap
 .player[hidden]{display:none}
 .player video{max-width:100%;max-height:80%}
 .player button{background:var(--ungu);border:0;border-radius:999px;padding:10px 24px;font:600 15px Inter,sans-serif;color:#09070d;cursor:pointer}
+/* tulisan PORTOFOLIO di belakang foto */
+.foto{position:relative;isolation:isolate;min-width:0;padding-top:72px}
+.foto img{position:relative}
+.judul{position:absolute;top:0;left:0;width:100%;height:auto;z-index:-1;font-family:Anton,Impact,'Arial Narrow',sans-serif;font-size:300px;pointer-events:none}
 </style>
 
 <nav class="w"><b>naufalproject.</b><div><a href="#karya">Karya</a><a href="#profil">Profil</a><a href="#kontak">Kontak</a></div></nav>
@@ -75,7 +79,8 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap
     <p><strong>Muhammad Usman Naufal</strong>, video editor di Jakarta Pusat. Saya menyusun cerita dari papan cerita sampai potongan akhir, dengan ritme, warna, dan teks yang mendukung isi video.</p>
     <div class="aksi"><a class="btn" href="#karya">Tonton karya</a><a class="btn alt" href="#grading">Color grading</a></div>
   </div>
-  <div class="foto"><img src="foto.webp" width="720" height="900" alt="Muhammad Usman Naufal berjas hitam dan berdasi"></div>
+  <div class="foto">
+    <svg class="judul" viewBox="0 0 600 340" role="img" aria-label="Portofolio"><defs><linearGradient id="pudar" gradientUnits="userSpaceOnUse" x1="0" y1="40" x2="0" y2="340"><stop offset="0" stop-color="#f3f0fa"/><stop offset=".55" stop-color="#c7a6ff" stop-opacity=".8"/><stop offset="1" stop-color="#9b5cff" stop-opacity="0"/></linearGradient></defs><text x="0" y="300" textLength="600" lengthAdjust="spacingAndGlyphs" fill="url(#pudar)">PORTOFOLIO</text></svg><img src="foto.webp" width="720" height="900" alt="Muhammad Usman Naufal berjas hitam dan berdasi"></div>
 </header>
 <div class="strip" aria-hidden="true"></div>
 
