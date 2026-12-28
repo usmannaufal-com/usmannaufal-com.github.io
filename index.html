@@ -56,14 +56,24 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap
 .btn.alt{background:transparent;color:var(--lila);border:1px solid var(--ungu)}
 .grade{margin-bottom:24px}
 .grade video{aspect-ratio:16/9}
+.foto img{-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 99%);mask-image:linear-gradient(to bottom,#000 62%,transparent 99%)}
+#grading{padding-top:56px}
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:760px;margin:0 auto}
+.reel{position:relative;aspect-ratio:9/16;border:0;padding:0;border-radius:12px;overflow:hidden;background:var(--panel);cursor:pointer}
+.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.reel::after{content:"\25B6";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:14px;line-height:40px;padding-left:2px;box-sizing:border-box;text-align:center}
+.player{position:fixed;inset:0;z-index:20;background:rgba(5,3,10,.95);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px}
+.player[hidden]{display:none}
+.player video{max-width:100%;max-height:80%}
+.player button{background:var(--ungu);border:0;border-radius:999px;padding:10px 24px;font:600 15px Inter,sans-serif;color:#09070d;cursor:pointer}
 </style>
 
-<nav class="w"><b>UsmanProject_</b><div><a href="#karya">Karya</a><a href="#profil">Profil</a><a href="#kontak">Kontak</a></div></nav>
+<nav class="w"><b>naufalproject.</b><div><a href="#karya">Karya</a><a href="#profil">Profil</a><a href="#kontak">Kontak</a></div></nav>
 <header class="w hero">
   <div class="txt">
     <h1>Video Editing <span>and Videografi</span></h1>
     <p><strong>Muhammad Usman Naufal</strong>, video editor di Jakarta Pusat. Saya menyusun cerita dari papan cerita sampai potongan akhir, dengan ritme, warna, dan teks yang mendukung isi video.</p>
-    <div class="aksi"><a class="btn" href="#karya">Tonton karya</a><a class="btn alt" href="grading.html">Color grading</a></div>
+    <div class="aksi"><a class="btn" href="#karya">Tonton karya</a><a class="btn alt" href="#grading">Color grading</a></div>
   </div>
   <div class="foto"><img src="foto.webp" width="720" height="900" alt="Muhammad Usman Naufal berjas hitam dan berdasi"></div>
 </header>
@@ -92,6 +102,17 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap
       <div class="meta"><small>01:04 · Vertikal 9:16</small><h3>Tutorial Editing</h3><p>Konten edukasi dengan teks animasi, sisipan visual, dan cuplikan proses editing di ponsel.</p></div>
     </article>
   </div>
+  <div id="grading">
+    <h2>Color Grading</h2>
+    <div class="reels">
+      <button class="reel" data-src="reel1.mp4" aria-label="Putar video color grading 1"><img src="reel1.jpg" alt=""></button>
+      <button class="reel" data-src="reel2.mp4" aria-label="Putar video color grading 2"><img src="reel2.jpg" alt=""></button>
+      <button class="reel" data-src="reel3.mp4" aria-label="Putar video color grading 3"><img src="reel3.jpg" alt=""></button>
+      <button class="reel" data-src="reel4.mp4" aria-label="Putar video color grading 4"><img src="reel4.jpg" alt=""></button>
+      <button class="reel" data-src="reel5.mp4" aria-label="Putar video color grading 5"><img src="reel5.jpg" alt=""></button>
+      <button class="reel" data-src="reel6.mp4" aria-label="Putar video color grading 6"><img src="reel6.jpg" alt=""></button>
+    </div>
+  </div>
 </section>
 
 <section id="profil">
@@ -108,6 +129,14 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap
     <li>Instagram: <a href="https://www.instagram.com/usmannaufal_" target="_blank" rel="noopener">@usmannaufal_</a></li>
   </ul>
 </div></footer>
+<div class="player" hidden><video controls playsinline></video><button type="button">Tutup</button></div>
+<script>
+const player=document.querySelector('.player'),pv=player.querySelector('video');
+document.querySelectorAll('.reel').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('video').forEach(v=>v.pause());pv.src=b.dataset.src;player.hidden=false;pv.play().catch(()=>{});}));
+function tutup(){pv.pause();pv.removeAttribute('src');pv.load();player.hidden=true;}
+player.querySelector('button').addEventListener('click',tutup);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!player.hidden)tutup();});
+</script>
 <script>
 document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>o!==v&&o.pause())));
 </script>
