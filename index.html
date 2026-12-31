@@ -84,6 +84,18 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap
 .foto>img{animation:naik 1s .5s ease-out both}
 .apps li{animation:muncul .6s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(1.1s + var(--i)*.15s)}
 @media(prefers-reduced-motion:reduce){.hero .txt>*,.judul,.foto>img,.apps li{animation:none}}
+.tab{display:flex;gap:8px;overflow-x:auto;padding-bottom:16px}
+.tab button{flex:none;font:600 14px Inter,sans-serif;background:transparent;color:var(--lila);border:1px solid var(--ungu);border-radius:999px;padding:8px 18px;cursor:pointer}
+.tab button[aria-pressed=true]{background:var(--ungu);color:#09070d}
+.rel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;align-items:flex-start;padding-bottom:14px}
+.rel>*{flex:0 0 min(300px,82%);scroll-snap-align:start;margin:0}
+.rel>.work.wide{flex-basis:min(520px,88%)}
+.rel>.reel{flex-basis:min(220px,60%)}
+.rel>[hidden]{display:none}
+.kosong{color:var(--mute)}
+.rel>.foto-karya{flex:0 0 auto;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.rel>.foto-karya[hidden]{display:none}
+.foto-karya img{display:block;height:min(440px,62vh);width:auto;max-width:86vw;object-fit:contain}
 </style>
 
 <nav class="w"><b>naufalproject.</b><div><a href="#karya">Karya</a><a href="#profil">Profil</a><a href="#kontak">Kontak</a></div></nav>
@@ -101,13 +113,14 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap
 
 <main class="w">
 <section id="karya">
-  <h2>Showreel</h2>
-  <article class="work wide">
+<h2>Karya</h2>
+<div class="tab"><button type="button" data-f="semua" aria-pressed="true">Semua</button><button type="button" data-f="desain" aria-pressed="false">Desain</button><button type="button" data-f="video" aria-pressed="false">Video</button><button type="button" data-f="website" aria-pressed="false">Website</button><button type="button" data-f="foto" aria-pressed="false">Foto</button></div>
+<div class="rel">
+<article data-cat="video" class="work wide">
     <video controls playsinline preload="none" poster="gunung.jpg" src="gunung.mp4" aria-label="Video pendakian gunung"></video>
     <div class="meta"><small>00:33 · Landscape 4:3</small><h3>Cerita Pendakian</h3><p>Vlog gunung dengan teks dinamis, transisi, efek multi-frame, dan pewarnaan sinematik.</p></div>
   </article>
-  <div class="duo">
-    <article class="work tall">
+<article data-cat="video" class="work tall">
       <video controls playsinline preload="none" poster="kereta.jpg" src="kereta.mp4" aria-label="Video sinematik perjalanan kereta"></video>
       <div class="insight">
         <a href="insight1.jpg" target="_blank" rel="noopener"><img src="insight1.jpg" width="720" height="1271" alt="Insight Reel: ringkasan tayangan dan interaksi"></a>
@@ -117,22 +130,29 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;overflow-wrap
       <ul class="stat"><li><b>24,8 rb</b> suka</li><li><b>3,2 rb</b> disimpan</li><li><b>1,8 rb</b> dibagikan</li><li><b>562</b> posting ulang</li><li><b>124</b> komentar</li><li><b>188</b> pengikut baru</li></ul>
       <p>Rata-rata ditonton 16 detik. Mayoritas pemirsa berusia 18–34 tahun (84,5%).</p></div>
     </article>
-    <article class="work tall">
+<article data-cat="video" class="work tall">
       <video controls playsinline preload="none" poster="tutorial.jpg" src="tutorial.mp4" aria-label="Video tutorial editing"></video>
       <div class="meta"><small>01:04 · Vertikal 9:16</small><h3>Tutorial Editing</h3><p>Konten edukasi dengan teks animasi, sisipan visual, dan cuplikan proses editing di ponsel.</p></div>
     </article>
-  </div>
-  <div id="grading">
-    <h2>Color Grading</h2>
-    <div class="reels">
-      <button class="reel" data-src="reel1.mp4" aria-label="Putar video color grading 1"><img src="reel1.jpg" alt=""></button>
-      <button class="reel" data-src="reel2.mp4" aria-label="Putar video color grading 2"><img src="reel2.jpg" alt=""></button>
-      <button class="reel" data-src="reel3.mp4" aria-label="Putar video color grading 3"><img src="reel3.jpg" alt=""></button>
-      <button class="reel" data-src="reel4.mp4" aria-label="Putar video color grading 4"><img src="reel4.jpg" alt=""></button>
-      <button class="reel" data-src="reel5.mp4" aria-label="Putar video color grading 5"><img src="reel5.jpg" alt=""></button>
-      <button class="reel" data-src="reel6.mp4" aria-label="Putar video color grading 6"><img src="reel6.jpg" alt=""></button>
-    </div>
-  </div>
+<button id="grading" type="button" data-cat="video" class="reel" data-src="reel1.mp4" aria-label="Putar video color grading 1"><img src="reel1.jpg" alt=""></button>
+<button type="button" data-cat="video" class="reel" data-src="reel2.mp4" aria-label="Putar video color grading 2"><img src="reel2.jpg" alt=""></button>
+<button type="button" data-cat="video" class="reel" data-src="reel3.mp4" aria-label="Putar video color grading 3"><img src="reel3.jpg" alt=""></button>
+<button type="button" data-cat="video" class="reel" data-src="reel4.mp4" aria-label="Putar video color grading 4"><img src="reel4.jpg" alt=""></button>
+<button type="button" data-cat="video" class="reel" data-src="reel5.mp4" aria-label="Putar video color grading 5"><img src="reel5.jpg" alt=""></button>
+<button type="button" data-cat="video" class="reel" data-src="reel6.mp4" aria-label="Putar video color grading 6"><img src="reel6.jpg" alt=""></button>
+<a class="foto-karya" data-cat="foto" href="foto1.jpg" target="_blank" rel="noopener"><img src="foto1.jpg" width="1600" height="1036" loading="lazy" alt="Penumpang menunggu dan kereta melaju"></a>
+<a class="foto-karya" data-cat="foto" href="foto2.jpg" target="_blank" rel="noopener"><img src="foto2.jpg" width="900" height="1600" loading="lazy" alt="Gunung dari padang rumput"></a>
+<a class="foto-karya" data-cat="foto" href="foto3.jpg" target="_blank" rel="noopener"><img src="foto3.jpg" width="900" height="1600" loading="lazy" alt="Punggungan bukit saat pagi"></a>
+<a class="foto-karya" data-cat="foto" href="foto4.jpg" target="_blank" rel="noopener"><img src="foto4.jpg" width="900" height="1600" loading="lazy" alt="Bintang di atas tenda"></a>
+<a class="foto-karya" data-cat="foto" href="foto5.jpg" target="_blank" rel="noopener"><img src="foto5.jpg" width="899" height="1600" loading="lazy" alt="Komposisi bulan melesat"></a>
+<a class="foto-karya" data-cat="foto" href="foto6.jpg" target="_blank" rel="noopener"><img src="foto6.jpg" width="900" height="1600" loading="lazy" alt="Kakek berjalan dengan efek gerak"></a>
+<a class="foto-karya" data-cat="foto" href="foto7.jpg" target="_blank" rel="noopener"><img src="foto7.jpg" width="900" height="1600" loading="lazy" alt="Panning truk kuning"></a>
+<a class="foto-karya" data-cat="foto" href="foto8.jpg" target="_blank" rel="noopener"><img src="foto8.jpg" width="900" height="1600" loading="lazy" alt="Rangkaian panning sepeda motor"></a>
+<a class="foto-karya" data-cat="foto" href="foto9.jpg" target="_blank" rel="noopener"><img src="foto9.jpg" width="900" height="1600" loading="lazy" alt="Langit kota saat senja dan malam"></a>
+<a class="foto-karya" data-cat="foto" href="foto10.jpg" target="_blank" rel="noopener"><img src="foto10.jpg" width="900" height="1600" loading="lazy" alt="Gedung tinggi disinari matahari sore"></a>
+<a class="foto-karya" data-cat="foto" href="foto11.jpg" target="_blank" rel="noopener"><img src="foto11.jpg" width="1067" height="1600" loading="lazy" alt="Taman di antara pepohonan"></a>
+</div>
+<p class="kosong" hidden>Belum ada karya di kategori ini.</p>
 </section>
 
 <section id="profil">
@@ -159,5 +179,11 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!player.hidden)tutu
 </script>
 <script>
 document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>o!==v&&o.pause())));
+</script>
+<script>
+document.querySelectorAll('.tab button').forEach(t=>t.addEventListener('click',()=>{const f=t.dataset.f;let n=0;
+document.querySelectorAll('.tab button').forEach(x=>x.setAttribute('aria-pressed',x===t));
+document.querySelectorAll('.rel>*').forEach(c=>{c.hidden=f!=='semua'&&c.dataset.cat!==f;if(c.hidden)c.querySelectorAll('video').forEach(v=>v.pause());else n++});
+document.querySelector('.kosong').hidden=n>0;document.querySelector('.rel').scrollLeft=0}));
 </script>
 </html>
